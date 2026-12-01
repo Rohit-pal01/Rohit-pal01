@@ -1,7 +1,11 @@
 <div align="center">
 
-<!-- Dynamic Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141618,50:1B1E21,100:5B8DEF&height=180&section=header&text=ROHIT%20PAL&fontSize=56&fontColor=F2EFE6&fontAlignY=38&desc=AI%20%26%20Software%20Developer%20%E2%80%A2%20B.Tech%20CSE%20%40%20MSIT&descSize=16&descAlignY=62&descColor=8A9097" width="100%" />
+<!-- Self-Hosted SVG Banner (Never times out) -->
+<a href="https://rohit-pal.vercel.app">
+  <img src="./banner.svg" alt="Rohit Pal — AI & Software Developer" width="100%" />
+</a>
+
+<br /><br />
 
 <p align="center">
   <a href="https://rohit-pal.vercel.app">
@@ -80,9 +84,13 @@ currently:
 ### `// 04` GITHUB ACTIVITY
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rohit-pal01&background=141618&border=2A2E32&stroke=2A2E32&ring=5B8DEF&fire=5B8DEF&currStreakLabel=5B8DEF&sideNums=F2EFE6&currStreakNum=F2EFE6&sideLabels=8A9097&dates=8A9097" alt="GitHub Streak" />
+  <a href="https://github.com/Rohit-pal01">
+    <img src="https://streak-stats.demolab.com?user=Rohit-pal01&background=141618&border=2A2E32&stroke=2A2E32&ring=5B8DEF&fire=5B8DEF&currStreakLabel=5B8DEF&sideNums=F2EFE6&currStreakNum=F2EFE6&sideLabels=8A9097&dates=8A9097" alt="GitHub Streak" />
+  </a>
   <br /><br />
-  <img src="https://ghchart.rshah.org/5B8DEF/Rohit-pal01" alt="Rohit Pal's GitHub Contribution Chart" width="90%" />
+  <a href="https://github.com/Rohit-pal01">
+    <img src="https://ghchart.rshah.org/5B8DEF/Rohit-pal01" alt="Rohit Pal's GitHub Contribution Chart" width="90%" />
+  </a>
 </div>
 
 <br />

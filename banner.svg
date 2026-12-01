@@ -1,0 +1,36 @@
+<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#2A2E32" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="0%" r="85%">
+      <stop offset="0%" stop-color="#5B8DEF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#141618" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Background -->
+  <rect width="900" height="200" rx="8" fill="#141618"/>
+  <rect width="900" height="200" rx="8" fill="url(#grid)"/>
+  <rect width="900" height="200" rx="8" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="899" height="199" rx="7.5" stroke="#2A2E32"/>
+
+  <!-- Technical Corner Brackets -->
+  <path d="M16 32V16H32" stroke="#5B8DEF" stroke-width="2" stroke-linecap="square"/>
+  <path d="M884 32V16H868" stroke="#5B8DEF" stroke-width="2" stroke-linecap="square"/>
+  <path d="M16 168V184H32" stroke="#5B8DEF" stroke-width="2" stroke-linecap="square"/>
+  <path d="M884 168V184H868" stroke="#5B8DEF" stroke-width="2" stroke-linecap="square"/>
+
+  <!-- Status Pill -->
+  <circle cx="430" cy="46" r="3.5" fill="#10B981"/>
+  <text x="441" y="50" fill="#8A9097" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" letter-spacing="2.2">ONLINE // NEW DELHI, IN</text>
+
+  <!-- Main Name -->
+  <text x="450" y="114" text-anchor="middle" fill="#F2EFE6" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="6">ROHIT PAL</text>
+
+  <!-- Accent Divider -->
+  <rect x="390" y="130" width="120" height="2.5" rx="1.25" fill="#5B8DEF"/>
+
+  <!-- Subtitle -->
+  <text x="450" y="160" text-anchor="middle" fill="#8A9097" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14" letter-spacing="2.5">AI &amp; SOFTWARE DEVELOPER  •  B.TECH CSE @ MSIT</text>
+</svg>
