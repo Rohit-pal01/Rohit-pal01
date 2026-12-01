@@ -26,10 +26,10 @@ name: Rohit Pal
 location: New Delhi, India
 education: B.Tech in Computer Science & Engineering @ MSIT (2025 – 2028)
 role: AI & Software Developer • Freelance Web & Software Developer
-focus:
-  - LLM Agents & Query Routing (Text-to-SQL + Hybrid RAG)
-  - High-Concurrency Full-Stack Web Systems (FastAPI, MERN, PostgreSQL)
-  - Quantitative LLM Evaluation (SQL Accuracy, Hit@5 / MRR)
+currently:
+  - Building AI-powered applications, backend APIs & scalable web systems
+  - Exploring new architectures, developer tools & software engineering practices
+  - Open to internships, freelance projects & engineering collaborations
 ```
 
 ---
@@ -77,11 +77,12 @@ focus:
 
 ---
 
-### `// 04` GITHUB METRICS
+### `// 04` GITHUB ACTIVITY
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rohit-pal01&show_icons=true&bg_color=141618&title_color=5B8DEF&icon_color=5B8DEF&text_color=F2EFE6&border_color=2A2E32&hide_border=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohit-pal01&layout=compact&bg_color=141618&title_color=5B8DEF&text_color=F2EFE6&border_color=2A2E32&hide_border=false" />
+  <img src="https://streak-stats.demolab.com?user=Rohit-pal01&background=141618&border=2A2E32&stroke=2A2E32&ring=5B8DEF&fire=5B8DEF&currStreakLabel=5B8DEF&sideNums=F2EFE6&currStreakNum=F2EFE6&sideLabels=8A9097&dates=8A9097" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://ghchart.rshah.org/5B8DEF/Rohit-pal01" alt="Rohit Pal's GitHub Contribution Chart" width="90%" />
 </div>
 
 <br />
