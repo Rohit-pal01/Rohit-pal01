@@ -42,9 +42,9 @@ currently:
 
 | Project | Domain | Architecture & Stack |
 | :--- | :--- | :--- |
-| **[Fintrix](https://github.com/Rohit-pal01)** | **AI Finance Assistant** | LLM agent routing queries to audited Text-to-SQL or hybrid RAG (`Python`, `FastAPI`, `PostgreSQL`, `pgvector (HNSW)`, `Gemini Embeddings`, `BM25`, `Docker`) |
-| **[QuickKart](https://github.com/Rohit-pal01)** | **Quick Commerce Platform** | Full-stack e-commerce with JWT auth, real-time cart & inventory tracking (`MongoDB`, `Express.js`, `React.js`, `Node.js`) |
-| **[SAMS](https://github.com/Rohit-pal01/Student-attendance-system)** | **Student Attendance System** | Dual student & faculty institutional portal with automated compliance reporting (`PHP`, `MySQL`, `JavaScript`) |
+| **[Fintrix](https://github.com/Rohit-pal01/fintrix)** | **AI Finance Assistant** | LLM agent routing queries to audited Text-to-SQL or hybrid RAG (`Python`, `FastAPI`, `PostgreSQL`, `pgvector (HNSW)`, `Gemini Embeddings`, `BM25`, `Docker`) |
+| **[QuickKart](https://github.com/Rohit-pal01/quickkart)** | **Quick Commerce Platform** | Full-stack e-commerce with JWT auth, real-time cart & inventory tracking (`MongoDB`, `Express.js`, `React.js`, `Node.js`) |
+| **[SAMS](https://github.com/Rohit-pal01/sams)** | **Student Attendance System** | Dual student & faculty institutional portal with automated compliance reporting (`PHP`, `MySQL`, `JavaScript`) |
 
 ---
 
